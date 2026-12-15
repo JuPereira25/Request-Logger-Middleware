@@ -1,0 +1,6 @@
+@Request_Logger_Middleware_HostAddress = http://localhost:5246
+
+GET {{Request_Logger_Middleware_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
