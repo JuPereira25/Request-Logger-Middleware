@@ -28,4 +28,5 @@ Ela serve para liberar a exibição dos logs da requisição no console, já que
 
 ## Resultado
 
-![Log da requisição](./info.jpg)
+![Log da requisição](./info.JPG)
+
